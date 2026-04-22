@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Caffe Mocha", "price": 4.5, "image": "coffee1.png" },
+  { "id": 2, "name": "Latte", "price": 5, "image": "coffee2.png" },
+  { "id": 3, "name": "Flat White", "price": 3.5, "image": "coffee3.png" },
+  { "id": 4, "name": "Americano", "price": 3, "image": "coffee4.png" }
+]
